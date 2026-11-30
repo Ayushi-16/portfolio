@@ -1,4 +1,4 @@
-#👋 Welcome to My Portfolio!
+👋 Welcome to My Portfolio!
 
 Hey there! Thanks for stopping by. I'm excited to share my journey, skills, and projects with you. 
 
